@@ -2,11 +2,9 @@
 
 Extract an complete process from insightface_tf to do face recognition and verification using pure TensorFlow.
 
-Demo: [http://chuyuan.vipgz1.idcfengye.com/](http://chuyuan.vipgz1.idcfengye.com/)
+> has been expired.....Demo: [http://chuyuan.vipgz1.idcfengye.com/](http://chuyuan.vipgz1.idcfengye.com/)
 
 ### Dataset
-
-Training and Testing Dataset Download Website: [Baidu](https://pan.baidu.com/s/1S6LJZGdqcZRle1vlcMzHOQ)
 
 Contains:
 
@@ -18,20 +16,20 @@ Contains:
 Make TFRecords File:
 
 ```
-$ python3 mx2tfrecords.py --bin_path '/data/ChuyuanXiong/up/face/faces_emore/train.rec' --idx_path '/data/ChuyuanXiong/up/face/faces_emore/train.idx' --tfrecords_file_path '/data/ChuyuanXiong/up/face/tfrecords'
+$ python3 mx2tfrecords.py --bin_path '/data/x/up/face/faces_emore/train.rec' --idx_path '/data/x/up/face/faces_emore/train.idx' --tfrecords_file_path '/data/x/up/face/tfrecords'
 ```
 
 
 Train:
 
 ```
-$ python3 train.py --tfrecords '/data/ChuyuanXiong/up/face/tfrecords/tran.tfrecords' --batch_size 64 --num_classes 85742 --lr [0.001, 0.0005, 0.0003, 0.0001] --ckpt_save_dir '/data/ChuyuanXiong/backup/face_real403_ckpt' --epoch 10000
+$ python3 train.py --tfrecords '/data/x/up/face/tfrecords/tran.tfrecords' --batch_size 64 --num_classes 85742 --lr [0.001, 0.0005, 0.0003, 0.0001] --ckpt_save_dir '/data/x/backup/face_real403_ckpt' --epoch 10000
 ```
 
 Test:
 
 ```
-$ python3 eval_veri.py --datasets '/data/ChuyuanXiong/up/face/faces_emore/cfp_fp.bin' --dataset_name 'cfp_fp' --num_classes 85742 --ckpt_restore_dir '/data/ChuyuanXiong/backup/face_ckpt/Face_vox_iter_78900.ckpt'
+$ python3 eval_veri.py --datasets '/data/x/up/face/faces_emore/cfp_fp.bin' --dataset_name 'cfp_fp' --num_classes 85742 --ckpt_restore_dir '/data/x/backup/face_ckpt/Face_vox_iter_78900.ckpt'
 ```
 
 
