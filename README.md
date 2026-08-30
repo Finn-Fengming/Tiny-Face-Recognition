@@ -1,3 +1,5 @@
+
+
 # Tiny-Face-Recognition
 
 Extract an complete process from insightface_tf to do face recognition and verification using pure TensorFlow.
@@ -9,7 +11,7 @@ Extract an complete process from insightface_tf to do face recognition and verif
 Contains:
 
 * train.rec/train.idx   : Main training data
-* \*.bin  : varification data
+* \*.bin  : verification data
 
 ### Examples
 
@@ -47,8 +49,6 @@ Limited by the training time, so I just release the half-epoch training results 
 
 
 
-
-
 # References
 
 1. [InsightFace_TF](https://github.com/auroua/InsightFace_TF)
@@ -62,4 +62,3 @@ booktitle={CVPR},
 year={2019}
 }
 ```
-
